@@ -1,0 +1,7 @@
+mode,model,adapter,n,token_f1,cited_gold,refusal_correct,false_refusals,format_ok,words,seconds,judge_score,judge_correct
+oracle,Qwen/Qwen3.5-4B,Qwen3.5-4B-r16,197,0.793,0.975,0.857,0.019,1.0,19.371,4.366,0.861,0.778
+oracle,Qwen/Qwen3.5-4B,—,197,0.516,0.901,0.571,0.025,0.822,37.041,4.626,0.864,0.796
+oracle,Qwen/Qwen3.5-9B,Qwen3.5-9B-r16,197,0.809,0.969,0.914,0.012,1.0,19.624,15.573,0.889,0.821
+oracle,Qwen/Qwen3.5-9B,—,197,0.543,0.914,0.371,0.0,0.934,32.609,8.747,0.907,0.84
+rag,Qwen/Qwen3.5-4B,Qwen3.5-4B-r16,197,0.791,0.959,0.5,0.01,1.0,23.345,5.144,0.864,0.779
+rag,Qwen/Qwen3.5-4B,—,197,0.534,0.938,0.5,0.021,0.838,35.594,4.168,0.885,0.831
