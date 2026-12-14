@@ -1,0 +1,10 @@
+.venv
+.git
+.env
+.idea
+data
+artifacts
+**/__pycache__
+models
+web/node_modules
+src/chemlit/static

@@ -1,0 +1,33 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.idea/
+.pytest_cache/
+.coverage
+
+# ChemLit-QA скачивается скриптом: исходные препринты в основном под CC BY-NC-ND
+data/raw/*.csv
+data/processed/
+
+# веса адаптеров и чекпоинты
+artifacts/adapters/
+artifacts/checkpoints/
+*.log
+
+# кеш моделей Hugging Face
+models/
+
+# фронтенд: зависимости и сборка (собирается npm run build и в Dockerfile)
+web/node_modules/
+src/chemlit/static/
+
+# кеш документов для режима rag: тексты фрагментов статей (лицензия CC BY-NC-ND)
+artifacts/eval/cases__*.json
+# промежуточный HTML отчёта (PDF собирается docs/export_report.py)
+docs/report.html
+
+# кеш документов для режима rag: тексты фрагментов статей (лицензия CC BY-NC-ND)
+artifacts/eval/cases__*.json
+# промежуточный HTML отчёта (PDF собирает docs/export_report.py)
+docs/report.html

@@ -1,0 +1,59 @@
+services:
+  # PostgreSQL с pgvector: слои raw -> cleaned -> features -> enriched и журнал serving (sql/schema.sql)
+  db:
+    image: pgvector/pgvector:pg17
+    environment:
+      POSTGRES_USER: chemlit
+      POSTGRES_PASSWORD: chemlit
+      POSTGRES_DB: chemlit
+    ports:
+      - "5434:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./sql:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U chemlit"]
+      interval: 5s
+      retries: 10
+
+  # REST API и интерфейс на http://localhost:8000 (Swagger: /docs)
+  api:
+    build: .
+    image: chemlit-rag
+    gpus: all
+    entrypoint: ["api"]
+    environment:
+      DATABASE_URL: postgresql://chemlit:chemlit@db:5432/chemlit
+      MODEL_ID: ${MODEL_ID-Qwen/Qwen3.5-4B}     # пусто — работает только поиск
+      ADAPTER: ${ADAPTER-Qwen3.5-4B-r16}        # LoRA-адаптер из artifacts/adapters
+      AB_LORA_SHARE: ${AB_LORA_SHARE:-0.5}
+      # Qwen3.5-4B в 4 битах занимает ~3 ГБ, эмбеддер и реранкер (~2.3 ГБ) помещаются рядом на GPU
+      EMBED_DEVICE: ${EMBED_DEVICE:-cuda}
+      RERANK_DEVICE: ${RERANK_DEVICE:-cuda}
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./models:/app/models
+      - ./artifacts:/app/artifacts
+    depends_on:
+      db:
+        condition: service_healthy
+
+  # Обучение QLoRA на GPU: docker compose run --rm train --model Qwen/Qwen3.5-4B
+  train:
+    image: chemlit-rag
+    profiles: ["train"]
+    gpus: all
+    shm_size: 2gb
+    entrypoint: ["train"]
+    environment:
+      DATABASE_URL: postgresql://chemlit:chemlit@db:5432/chemlit
+    volumes:
+      # Код, модели, данные и адаптеры лежат в папке проекта на хосте, а не на виртуальном диске Docker
+      - ./src:/app/src
+      - ./models:/app/models
+      - ./data:/app/data
+      - ./artifacts:/app/artifacts
+
+volumes:
+  pgdata:
