@@ -1,0 +1,93 @@
+[
+ {
+  "question": "What is the chloride diffusion coefficient of LC3-50 in m2/s?",
+  "base": "The provided documents do not contain the specific numerical value for the chloride diffusion coefficient of LC3-50 in m²/s.\n\nDocument [1] states that the diffusion coefficient for LC3-50 is \"10 times lower than that for plain Portland cement\" but does not provide the actual value for either material [1].",
+  "base_refused": false,
+  "sources": [
+   "7.08.017",
+   "7.08.017",
+   "8.02.016",
+   "8.02.016"
+  ],
+  "lora": "The answer is not in the documents.",
+  "lora_refused": true
+ },
+ {
+  "question": "What pore threshold radius did LC3-50 made with a 17% kaolinite clay reach at 3 days?",
+  "base": "The provided documents do not contain information regarding the pore threshold radius for LC3-50 blends made with 17% kaolinite clay at 3 days.\n\nDocument [1] states that for LC3-50 blends with calcined clays having a high original kaolinite content (> 65%), a low pore threshold radius of about 10 nm is reached already at 3 days. It also mentions that by 28 days, blends with 40% kaolinite content give a well-refined pore structure, but it does not provide specific data for 17% kaolinite content or the pore threshold at 3 days for that specific composition.",
+  "base_refused": false,
+  "sources": [
+   "7.08.017",
+   "8.02.016",
+   "8.02.016",
+   "8.02.016"
+  ],
+  "lora": "The answer is not in the documents.",
+  "lora_refused": true
+ },
+ {
+  "question": "What water-to-cement ratio was used for the precast concrete blocks produced with LC3 in Cuba?",
+  "base": "The provided documents do not contain the specific water-to-cement ratio used for the precast concrete blocks produced with LC3 in Cuba.\n\nDocument [1] mentions that in Cuba, cement was used in several applications including \"pre-cast concrete culverts,\" but it does not specify the water-to-cement ratio for these blocks or culverts. It only notes that for roof tiles in India, a ratio of 0.5 was used compared to 0.475 for the fly ash blend. Document [4] specifies a water-to-binder ratio of 0.4 for laboratory paste studies, but this does not apply to the field production of precast blocks in Cuba.\n\nAnswer: Not in the documents.",
+  "base_refused": true,
+  "sources": [
+   "7.08.017",
+   "7.08.017",
+   "7.08.017",
+   "8.02.016"
+  ],
+  "lora": "The answer is not in the documents.",
+  "lora_refused": true
+ },
+ {
+  "question": "How many tonnes of LC3 were produced during the industrial trial in India?",
+  "base": "The answer is not in the documents.",
+  "base_refused": true,
+  "sources": [
+   "7.08.017",
+   "7.08.017",
+   "8.02.016",
+   "7.08.017"
+  ],
+  "lora": "The answer is not in the documents.",
+  "lora_refused": true
+ },
+ {
+  "question": "Which superplasticizer was used for the LC3 roof tiles made in India?",
+  "base": "The provided documents do not contain the name of the specific superplasticizer used for the LC3 roof tiles made in India.\n\nDocument [1] mentions that \"superplasticizers\" were used in general terms for the roof tiles in India but does not specify the brand or type. Document [4] mentions \"Rheobuild 5500\" superplasticizer, but this is in the context of mortar and paste formulations, not the specific Indian roof tiles.",
+  "base_refused": false,
+  "sources": [
+   "7.08.017",
+   "8.02.016",
+   "8.02.016",
+   "2.09.006"
+  ],
+  "lora": "The answer is not in the documents.",
+  "lora_refused": true
+ },
+ {
+  "question": "What carbonation depth in mm did LC3-50 mortar reach after 2 years of outdoor exposure?",
+  "base": "The provided documents do not contain the specific carbonation depth in mm that LC3-50 mortar reached after 2 years of outdoor exposure.\n\nDocument [1] mentions that \"Fig. 7 shows the carbonation of mortars exposed indoors and outdoors at EPFL in Switzerland after 2 years,\" but the text of the document itself does not provide the numerical data from this figure.",
+  "base_refused": false,
+  "sources": [
+   "7.08.017",
+   "8.02.016",
+   "7.08.017",
+   "7.08.017"
+  ],
+  "lora": "The answer is not in the documents.",
+  "lora_refused": true
+ },
+ {
+  "question": "What CO2 reduction in percent does LC3-50 achieve compared to Portland cement?",
+  "base": "LC3-50 achieves around 30% CO2 emissions savings compared to Portland cement (OPC).\n\n[1]",
+  "base_refused": false,
+  "sources": [
+   "7.08.017",
+   "7.08.017",
+   "8.02.016",
+   "7.08.017"
+  ],
+  "lora": "The answer is not in the documents.",
+  "lora_refused": true
+ }
+]

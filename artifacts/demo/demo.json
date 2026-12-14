@@ -1,0 +1,119 @@
+[
+ {
+  "question": "What is the freeze-thaw resistance of LC3-50 concrete after 300 cycles?",
+  "base": "The answer is not in the documents.",
+  "base_refused": true,
+  "sources": [
+   "8.02.016",
+   "7.08.017",
+   "7.08.017",
+   "8.02.016"
+  ],
+  "lora": "The answer is not in the documents.",
+  "lora_refused": true
+ },
+ {
+  "question": "What is the 365-day compressive strength of LC3-50 mortar made with 95% calcined kaolinite clay?",
+  "base": "The answer is not in the documents.",
+  "base_refused": true,
+  "sources": [
+   "8.02.016",
+   "8.02.016",
+   "8.02.016",
+   "7.08.017"
+  ],
+  "lora": "The answer is not in the documents.",
+  "lora_refused": true
+ },
+ {
+  "question": "How much autogenous shrinkage does LC3-50 paste show at 28 days?",
+  "base": "The provided documents do not contain information regarding the autogenous shrinkage of LC3-50 paste at 28 days.",
+  "base_refused": false,
+  "sources": [
+   "8.02.016",
+   "8.02.016",
+   "8.02.016",
+   "8.02.016"
+  ],
+  "lora": "The answer is not in the documents.",
+  "lora_refused": true
+ },
+ {
+  "question": "What is the elastic modulus of LC3-50 concrete compared to Portland cement concrete?",
+  "base": "The provided documents do not contain information regarding the elastic modulus of LC3-50 concrete compared to Portland cement concrete. They discuss strength, pozzolanic reactivity, and durability (such as chloride resistance), but do not mention elastic modulus.\n\nAnswer: The answer is not in the documents.",
+  "base_refused": true,
+  "sources": [
+   "8.02.016",
+   "7.08.017",
+   "7.08.017",
+   "8.02.016"
+  ],
+  "lora": "The answer is not in the documents.",
+  "lora_refused": true
+ },
+ {
+  "question": "What is the thermal conductivity of LC3 mortar?",
+  "base": "The provided documents do not contain information regarding the thermal conductivity of LC3 mortar. They discuss properties such as chloride penetration, carbonation, pore refinement, and mechanical strength, but do not mention thermal conductivity.\n\nAnswer: Not in the documents.",
+  "base_refused": true,
+  "sources": [
+   "8.02.016",
+   "7.08.017",
+   "7.08.017",
+   "7.08.017"
+  ],
+  "lora": "The answer is not in the documents.",
+  "lora_refused": true
+ },
+ {
+  "question": "How does LC3-50 behave at elevated temperatures such as 600 °C?",
+  "base": "The provided documents do not contain information regarding the behavior of LC3-50 at elevated temperatures such as 600 °C. The documents focus on hydration kinetics, heat release during cement setting, and chemical composition at room temperature (up to 28 days).",
+  "base_refused": false,
+  "sources": [
+   "8.02.016",
+   "8.02.016",
+   "8.02.016",
+   "8.02.016"
+  ],
+  "lora": "The answer is not in the documents.",
+  "lora_refused": true
+ },
+ {
+  "question": "What is the drying shrinkage of mortars containing metakaolin and limestone?",
+  "base": "The provided documents do not contain information regarding the drying shrinkage of mortars containing metakaolin and limestone. They focus on mechanical properties, microstructural development, and chemical reactions such as calcium hydroxide consumption.",
+  "base_refused": false,
+  "sources": [
+   "2.09.006",
+   "2.09.006",
+   "2.09.006",
+   "8.02.016"
+  ],
+  "lora": "The answer is not in the documents.",
+  "lora_refused": true
+ },
+ {
+  "question": "What kaolinite content of the calcined clay gives LC3-50 strength comparable to Portland cement?",
+  "base": "The documents state that clays containing about 40% kaolinite or above give strengths comparable to plain Portland cement when used in LC3-50 [1, 3].",
+  "base_refused": false,
+  "sources": [
+   "7.08.017",
+   "8.02.016",
+   "7.08.017",
+   "7.08.017"
+  ],
+  "lora": "About 40% kaolinite content or above [1]",
+  "lora_refused": false
+ },
+ {
+  "question": "Explain the LC3 formulation and what is LC3-50?",
+  "base": "LC3 is a cement formulation that combines two widely available materials to substitute clinker: **calcined kaolinitic clays** and **limestone** [2]. In this system, calcined kaolinitic clays react as a pozzolanic material with portlandite, water, and sulfate to form C-A-S-H, ettringite, and AFm phases, while limestone reacts with aluminate from the metakaolin to enhance the formation of carboaluminate phases [2].\n\n**LC3-50** refers to a specific blend within the LC3 system where the **clinker content is reduced to 50%** [2]. This blend typically consists of 50% clinker, 25% calcined clay, and",
+  "base_refused": false,
+  "sources": [
+   "8.02.016",
+   "8.02.016",
+   "8.02.016",
+   "8.02.016"
+  ],
+  "lora": "LC3 is a type of cement that combines calcined kaolinitic clays and limestone to substitute clinker, thereby reducing the environmental impact of cement production. LC3-50 specifically refers to a blend where the clinker content is reduced to 50%. [2]",
+  "lora_refused": false
+ }
+]
